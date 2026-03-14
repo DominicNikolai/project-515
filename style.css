@@ -50,7 +50,8 @@ header img {
   aspect-ratio: 1;
   object-fit: cover;
   filter: grayscale(1) blur(0px);
-  mask: linear-gradient(-45deg, #0000, #000, #0000),
+  mask:
+    linear-gradient(-45deg, #0000, #000, #0000),
     linear-gradient(-90deg, #0000, #000, #0000),
     radial-gradient(circle at center, #000, hsl(0 0% 100% / 0.5), #0000 70%);
   mask-composite: intersect;
@@ -63,14 +64,16 @@ body {
   min-height: 100vh;
   font-family: 'Enriqueta', serif;
   overflow-x: hidden;
-  background: linear-gradient(
-    -30deg,
-    transparent,
-    hsl(0 0% 0% / var(--strength, 0.05)) 10% 15%,
-    transparent 30% 50%,
-    hsl(0 0% 0% / var(--strength, 0.05)) 70% 75%,
-    transparent
-  ), canvas;
+  background:
+    linear-gradient(
+      -30deg,
+      transparent,
+      hsl(0 0% 0% / var(--strength, 0.05)) 10% 15%,
+      transparent 30% 50%,
+      hsl(0 0% 0% / var(--strength, 0.05)) 70% 75%,
+      transparent
+    ),
+    canvas;
   background-attachment: fixed;
 }
 
@@ -81,12 +84,9 @@ body::before {
   height: 100vh;
   width: 100vw;
   position: fixed;
-  background: linear-gradient(
-        90deg,
-        var(--line) 1px,
-        transparent 1px var(--size)
-      )
-      50% 50% / var(--size) var(--size),
+  background:
+    linear-gradient(90deg, var(--line) 1px, transparent 1px var(--size)) 50% 50% /
+      var(--size) var(--size),
     linear-gradient(var(--line) 1px, transparent 1px var(--size)) 50% 50% /
       var(--size) var(--size);
   mask: linear-gradient(-25deg, transparent 30%, white);
@@ -125,8 +125,9 @@ header h1 {
 header h1 span {
   font-size: 0.4em;
   font-weight: 600;
-  font-family: 'SF Pro Text', 'SF Pro Icons', 'AOS Icons', 'Helvetica Neue',
-    Helvetica, Arial, sans-serif, system-ui;
+  font-family:
+    'SF Pro Text', 'SF Pro Icons', 'AOS Icons', 'Helvetica Neue', Helvetica,
+    Arial, sans-serif, system-ui;
   color: hsl(15 80% 50%);
 }
 
@@ -240,7 +241,8 @@ div.tp-dfwv {
           (
               var(--char-total) *
                 (var(--pixels-per-character) * var(--delay-multiplier))
-            ) * 1px
+            ) *
+            1px
         )
     );
   }
@@ -254,7 +256,8 @@ div.tp-dfwv {
           (
               var(--word-total) *
                 (var(--pixels-per-character) * var(--delay-multiplier))
-            ) * 1px
+            ) *
+            1px
         )
     );
   }
@@ -271,7 +274,8 @@ div.tp-dfwv {
                   var(--char-total) *
                     (var(--pixels-per-character) * var(--delay-multiplier))
                 )
-            ) * 1px
+            ) *
+            1px
         )
     );
     --end: calc(var(--start) + (var(--pixels-per-character) * 1px));
@@ -293,7 +297,8 @@ div.tp-dfwv {
                   var(--word-total) *
                     (var(--pixels-per-character) * var(--delay-multiplier))
                 )
-            ) * 1px
+            ) *
+            1px
         )
     );
     --end: calc(var(--start) + (var(--pixels-per-character) * 1px));
@@ -394,7 +399,8 @@ div.tp-dfwv {
             (
               var(--word-total) *
                 (var(--pixels-per-character) * var(--delay-multiplier))
-            ) * 1px
+            ) *
+            1px
         )
     );
   }
@@ -408,7 +414,8 @@ div.tp-dfwv {
             (
               var(--char-total) *
                 (var(--pixels-per-character) * var(--delay-multiplier))
-            ) * 1px
+            ) *
+            1px
         )
     );
   }
