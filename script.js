@@ -1,6 +1,5 @@
 import { Pane } from 'https://cdn.skypack.dev/tweakpane@4.0.4';
 import Splitting from 'https://cdn.skypack.dev/splitting';
-
 const result = Splitting();
 document.documentElement.style.setProperty(
   '--char-total',
